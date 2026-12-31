@@ -1,0 +1,9 @@
+Package: com.haku.cc26glass
+Name: CC26Glass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Bien Control Center iOS 15 thanh phong cach Liquid Glass cua iOS 26 (bo goc, vien sang kinh long, do bong, nay lo xo).
+Maintainer: Haku
+Author: Haku
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
